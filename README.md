@@ -149,12 +149,6 @@ Grounded Response (never fabricates regulations)
 - **JWT** (python-jose)
 - **bcrypt** (password hashing)
 
-### AI / IBM Ecosystem
-- **IBM watsonx** (AI model serving)
-- **IBM Granite** (ibm/granite-13b-instruct-v2)
-- **RAG Pipeline** (structured retrieval)
-- **Multi-Agent Architecture** (IBM-compatible orchestration)
-
 ---
 
 ## 🗄️ Database Schema
